@@ -1,0 +1,151 @@
+# Task: Technical Project Summary and Engineering Retrospective
+
+Please review the following project Wiki and relevant technical documentation:
+
+[INSERT WIKI PAGE OR LOCAL PATH]
+
+The goal is to create a clear, concise, technically accurate summary of the project for a general AI/ML engineering audience without specialized cybersecurity knowledge.
+
+## 1. Project Overview
+
+Explain the project in simple, professional English:
+
+1. What problem are we trying to solve?
+2. Why is this problem important?
+3. What makes it technically challenging?
+4. What is the overall solution?
+5. What are the major system components?
+6. How are AI/ML or LLMs used?
+7. What has been achieved so far?
+
+Keep the explanation understandable to an engineer who is familiar with AI/ML but not security.
+
+Provide three versions:
+- 30-second overview (60–75 words)
+- 90-second overview (150–190 words)
+- Detailed technical overview (approximately 400 words)
+
+## 2. Technical Architecture and Implementation
+
+Describe:
+
+- End-to-end system architecture
+- Data sources, inputs, and outputs
+- Data processing and feature engineering
+- Python and PySpark implementation
+- AI/LLM model integration
+- Evaluation and testing infrastructure
+- Scalability, reliability, and reproducibility
+
+Explain why major technical decisions were made.
+
+Focus on engineering reasoning rather than listing technologies.
+
+## 3. Engineering Contributions
+
+Identify the main technical contributions documented in the Wiki.
+
+For each contribution, explain:
+
+- Problem addressed
+- Technical solution
+- Specific implementation
+- Technologies used
+- Challenges encountered
+- Results and impact
+
+Distinguish individual contributions from team-level work whenever the documentation supports that distinction.
+
+Do not attribute ownership without evidence.
+
+## 4. AI/LLM Evaluation Methodology
+
+Explain in detail:
+
+1. What models or approaches were evaluated?
+2. How were evaluation datasets constructed?
+3. What evaluation metrics were used?
+4. How was ground truth established?
+5. Were automated evaluation tools or LLM-based judges used?
+6. How were false positives, false negatives, and other model failures analyzed?
+7. How were model versions or alternative approaches compared?
+8. How were improvements validated?
+
+Include specific implementation details and verified metrics where available.
+
+## 5. Failure Analysis and Engineering Improvements
+
+Identify the three most important technical challenges or failures documented in the project.
+
+For each example, explain:
+
+**Problem → Investigation → Root Cause → Solution → Verification → Outcome**
+
+Focus on:
+- Debugging methodology
+- Data-quality problems
+- Unexpected model behavior
+- Engineering tradeoffs
+- Root-cause analysis
+- Controlled experiments
+- Regression testing
+- Measurable improvements
+
+Use real examples only.
+
+## 6. Technical Design Review Questions
+
+Generate 12 technical questions that an experienced AI/ML engineer might ask when reviewing this project.
+
+Prioritize:
+- AI/LLM architecture
+- Python implementation
+- Model evaluation
+- Benchmark design
+- Failure analysis
+- Experimental methodology
+- Data quality
+- Scalability
+- Technical tradeoffs
+
+For each question, provide a concise, evidence-based answer.
+
+Include references to the relevant Wiki sections or code when available.
+
+## 7. Project Retrospective
+
+Summarize:
+
+- Three major technical achievements
+- Three difficult engineering challenges
+- Three key lessons learned
+- Areas for future improvement
+- Engineering principles that could apply to other AI/ML applications
+
+## 8. Final Executive Technical Summary
+
+Create a concise one-page summary containing:
+
+1. Project objective — 2 sentences
+2. Overall technical approach — 3 sentences
+3. Five key engineering contributions
+4. Three meaningful results or metrics
+5. Two important failure-analysis examples
+6. Three transferable AI/ML engineering lessons
+
+## Communication Guidelines
+
+- Write in clear, simple, conversational English.
+- Assume the reader understands AI/ML but does not specialize in cybersecurity.
+- Minimize security-specific terminology.
+- Explain necessary technical terms briefly.
+- Emphasize Python engineering, AI evaluation, experimentation, debugging, and measurable results.
+- Focus on technical substance rather than buzzwords.
+- Avoid unnecessary implementation details in the high-level summaries.
+- Do not invent metrics, outcomes, or contributions.
+- Separate documented facts from assumptions and unanswered questions.
+- Cite source Wiki sections or files for technical claims.
+- Respect internal data classification and confidentiality rules.
+- Do not modify source files.
+
+**The final output should be understandable to a general AI/ML engineering audience and clearly explain what was built, how it works, why particular engineering decisions were made, how the system was evaluated, and what was learned.**
